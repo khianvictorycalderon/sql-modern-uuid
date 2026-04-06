@@ -3,11 +3,11 @@ Demonstrates basic usage of modern UUIDs (by default).
 
 ## Previews
 
-MySQL Preview
-![MySQL Preview](mysql_preview.png)
-
 PostgreSQL Preview
 ![PostgreSQL Preview](postgresql_preview.png)
+
+MySQL Preview
+![MySQL Preview](mysql_preview.png)
 
 ## Prerequisites
 - PHPMyAdmin (Usually with XAMPP, for MySQL)
